@@ -10,4 +10,44 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
+## 📊 Dataset Information
+
+- **Number of columns**: 24
+- **Stored in**: MySQL
+
+---
+
+## 🔧 Steps Involved
+
+### 1. Data Cleaning & Preparation
+
+- Categorized `Income` into bands:
+  - `Low`
+  - `Mid`
+  - `High`
+- Standardized gender, nationality, and other categorical variables.
+- Used conditional columns in Power BI to create income bands.
+- Replaced branch codes (`'1'`, `'2'`, etc.) with readable branch names.
+- Mapped gender codes:
+  - `'1'` → `Male`
+  - `'2'` → `Female`
+
+---
+
+### 2. Exploratory Data Analysis (EDA)
+
+- Categorical analysis on:
+  - Gender
+  - Nationality
+- Numerical analysis on:
+  - Credit Card Balance
+  - Bank Loans
+  - Bank Deposits
+  - Checking Account
+  - Saving Account
+  - Estimated Income
+  - Superannuation Savings
+
+---
+
 
