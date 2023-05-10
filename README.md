@@ -50,4 +50,12 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
+### 3. Key Insights from EDA
+
+- Strong positive correlation between:
+  - `Bank Deposits`, `Checking Account`, `Saving Account`, and `Foreign Currency Account`.
+- Customers with high balance in one account type tend to hold substantial funds in other accounts as well.
+
+---
+
 
