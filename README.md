@@ -58,4 +58,21 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
+## 📈 Dashboard Pages (Power BI)
+
+1. **Home**
+2. **Loan Analysis**
+3. **Deposit Analysis**
+4. **Summary**
+
+---
+
+## 🚀 Tools & Technologies
+
+- **Database**: MySQL
+- **Visualization**: Power BI
+- **Languages**: SQL, DAX (in Power BI)
+
+---
+
 
