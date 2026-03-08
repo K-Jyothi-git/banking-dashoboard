@@ -1,23 +1,23 @@
-# 🏦 Banking Dashboard - End-to-End Data Analysis Project
+# Banking Dashboard - End-to-End Data Analysis Project
 
 This project focuses on building an interactive **Banking Dashboard** using Power BI. It involves the complete data analysis lifecycle — from data cleaning and transformation to exploratory data analysis (EDA) and visualization.
 
 ---
 
-## 📌 Project Workflow
+## Project Workflow
 
 Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI Dashboard
 
 ---
 
-## 📊 Dataset Information
+## Dataset Information
 
 - **Number of columns**: 24
 - **Stored in**: MySQL
 
 ---
 
-## 🔧 Steps Involved
+## Steps Involved
 
 ### 1. Data Cleaning & Preparation
 
@@ -58,7 +58,7 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
-## 📈 Dashboard Pages (Power BI)
+## Dashboard Pages (Power BI)
 
 1. **Home**
 2. **Loan Analysis**
@@ -67,7 +67,7 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
-## 🚀 Tools & Technologies
+## Tools & Technologies
 
 - **Database**: MySQL
 - **Visualization**: Power BI
@@ -75,7 +75,7 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ---
 
-## 🧠 Learnings
+## Learnings
 
 - Data wrangling using SQL
 - Power BI conditional columns
@@ -83,28 +83,28 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 - Building multi-page dashboards for presentation
 
 ---
-### ✅ Page 1: Home  
+### Page 1: Home  
 > Overview of the banking data with summary statistics and key visuals.  
 
 <img src="powerbi/page1_home.png" alt="Page 1 - Home" width="700"/>
 
 ---
 
-### ✅ Page 2: Loan Analysis  
+### Page 2: Loan Analysis  
 > Insights into loan distribution, types, and customer segments.  
 
 <img src="powerbi/page2_loan_analysis.png" alt="Page 2 - Loan Analysis" width="700"/>
 
 ---
 
-### ✅ Page 3: Deposit Analysis  
+### Page 3: Deposit Analysis  
 > Breakdown of account balances, deposit types, and correlation patterns.  
 
 <img src="powerbi/page3_deposit_analysis.png" alt="Page 3 - Deposit Analysis" width="700"/>
 
 ---
 
-### ✅ Page 4: Summary  
+### Page 4: Summary  
 > Final insights from EDA, including correlations and demographic trends.  
 
 <img src="powerbi/page4_summary.png" alt="Page 4 - Summary" width="700"/>
